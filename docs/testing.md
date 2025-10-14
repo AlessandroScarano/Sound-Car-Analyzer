@@ -59,6 +59,16 @@ python -m backend.engine_analyzer.pipeline sample_engine.wav
 
 L'output mostrerà lo stesso payload JSON prodotto dall'endpoint `/analyze`.
 
+### Alternativa rapida
+
+Per ottenere lo stesso risultato con un solo comando si può usare lo script di
+supporto incluso nel repository:
+
+```bash
+bash scripts/quicktest.sh            # crea sample_engine.wav (se manca) e lancia la pipeline
+bash scripts/quicktest.sh miofile.wav  # analizza un file personalizzato già presente
+```
+
 ## 5. Pulizia
 
 Quando il test è terminato è possibile eliminare il file temporaneo:

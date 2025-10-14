@@ -22,11 +22,18 @@ Questo repository contiene al momento:
 ## Avvio rapido
 1. Creare ed attivare un virtual environment Python 3.10+.
 2. Installare le dipendenze: `pip install -r requirements.txt`.
-3. Avviare l'API: `uvicorn backend.main:app --reload`.
-4. Effettuare una richiesta `POST /analyze` con un file WAV (`multipart/form-data`).
+3. (Opzionale ma consigliato) Eseguire uno **smoke test locale**:
+   ```bash
+   bash scripts/quicktest.sh
+   ```
+   Il comando crea un file `sample_engine.wav` temporaneo (se non esiste) e lo
+   analizza tramite la pipeline Python restituendo il payload JSON con profilo e
+   diagnosi simulata.
+4. Avviare l'API: `uvicorn backend.main:app --reload`.
+5. Effettuare una richiesta `POST /analyze` con un file WAV (`multipart/form-data`).
 
-Per istruzioni dettagliate su come generare un file audio di esempio e verificare
-l'endpoint o la pipeline da linea di comando consulta [docs/testing.md](docs/testing.md).
+Per istruzioni dettagliate, varianti e troubleshooting consulta
+[docs/testing.md](docs/testing.md).
 
 ## Roadmap
 - [ ] Raccolta dataset iniziale e definizione linee guida di registrazione.
